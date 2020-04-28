@@ -1,8 +1,8 @@
 %global srcname dbus-python-client-gen
 
 Name:           python-%{srcname}
-Version:        0.6
-Release:        2%{?dist}
+Version:        0.7
+Release:        3%{?dist}
 Summary:        Python Library for Generating dbus-python Client Code
 
 License:        MPLv2.0
@@ -50,6 +50,9 @@ PYTHONPATH=%{buildroot}%{python3_sitelib} py.test-%{python3_version} -v tests
 %{python3_sitelib}/dbus_python_client_gen-*.egg-info/
 
 %changelog
+* Wed Oct 30 2019  Dennis Keefe <dkeefe@redhat.com> - 0.7-3
+- Update to 0.7-3
+ 
 * Fri Feb 09 2018 Fedora Release Engineering <releng@fedoraproject.org> - 0.6-2
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_28_Mass_Rebuild
 
